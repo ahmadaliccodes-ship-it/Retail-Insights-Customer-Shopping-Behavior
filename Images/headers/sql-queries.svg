@@ -1,0 +1,25 @@
+<svg width="1200" height="110" viewBox="0 0 1200 110" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="sql-queries" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B1F3A"/>
+      <stop offset="100%" stop-color="#132C50"/>
+    </linearGradient>
+    <linearGradient id="sql-queries-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1F7A6C"/>
+      <stop offset="55%" stop-color="#2FA390"/>
+      <stop offset="100%" stop-color="#E8A33D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="110" rx="10" fill="url(#sql-queries)"/>
+  <rect x="0" y="106" width="1200" height="4" fill="url(#sql-queries-accent)"/>
+  <circle cx="70" cy="55" r="34" fill="#1F7A6C"/>
+  <circle cx="70" cy="55" r="34" fill="none" stroke="#2FA390" stroke-width="2" opacity="0.6"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="65" cy="44" rx="14" ry="5" fill="#FFFFFF" stroke="none"/>
+    <path d="M51 44 v18 c0 2.8 6.3 5 14 5 s14 -2.2 14 -5 v-18"/>
+    <path d="M51 53 c0 2.8 6.3 5 14 5 s14 -2.2 14 -5" fill="none"/>
+  </g>
+  <ellipse cx="65" cy="62" rx="14" ry="5" fill="#E8A33D" opacity="0.85"/>
+  <text x="128" y="46" fill="#8FA3C2" font-size="14" font-weight="600" letter-spacing="2">06  &#8226;  DATA LAYER</text>
+  <text x="126" y="80" fill="#FFFFFF" font-size="34" font-weight="700">SQL Queries</text>
+</svg>

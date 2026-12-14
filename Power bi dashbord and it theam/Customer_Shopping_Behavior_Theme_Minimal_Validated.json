@@ -1,0 +1,40 @@
+{
+  "name": "Customer Shopping Behavior - Navy Teal Amber",
+  "dataColors": [
+    "#159D91",
+    "#F0B84B",
+    "#E47D65",
+    "#142B4A",
+    "#5B8DEF",
+    "#72B7B2",
+    "#A7B9CC",
+    "#D98C5F",
+    "#64748B",
+    "#B8A1D9"
+  ],
+  "background": "#F3F6FA",
+  "foreground": "#142B4A",
+  "tableAccent": "#159D91",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 32,
+      "color": "#142B4A"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#142B4A"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#142B4A"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#64748B"
+    }
+  }
+}
